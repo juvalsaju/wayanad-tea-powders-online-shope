@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delivery Addresses — J J SPICES</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="account.js"></script>
+  <script defer src="address.js"></script>
+</head>
+<body>
+  <div class="top-banner">
+    J J SPICES &bull; Save your delivery address for fast Wayanad &amp; India dispatch
+  </div>
+
+  <header class="header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">
+        <span class="logo-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="54" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="jjSealGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f7fdf8"/>
+                <stop offset="100%" stop-color="#dcf2e0"/>
+              </linearGradient>
+              <linearGradient id="jjRingGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#69ca7b"/>
+                <stop offset="100%" stop-color="#3f9a51"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="29.5" fill="url(#jjSealGrad)" stroke="url(#jjRingGrad)" stroke-width="2.6"/>
+            <circle cx="32" cy="32" r="25" stroke="#c96f32" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+            <path d="M20 20C22.5 14.5 28.5 14 32 18.5C35.5 14 41.5 14.5 44 20C39 21.5 35 20.5 32 18.5C29 20.5 25 21.5 20 20Z" fill="#4cae5f"/>
+            <path d="M32 9.5L33.1 12.4L36 13.5L33.1 14.6L32 17.5L30.9 14.6L28 13.5L30.9 12.4L32 9.5Z" fill="#c96f32"/>
+            <text x="32" y="36" text-anchor="middle" fill="#256e35" font-family="Georgia, serif" font-size="16" font-weight="700" letter-spacing="1.2">JJ</text>
+            <rect x="11" y="39.5" width="42" height="12.5" rx="6.25" fill="#4cae5f"/>
+            <text x="32" y="48.2" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="7.6" font-weight="700" letter-spacing="0.9">SPICES</text>
+          </svg>
+        </span>
+        <div>
+          <strong>J J SPICES</strong>
+          <small>Wayanad Tea, Spices &amp; Sweets</small>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Main Menu">
+        <a href="index.html">Storefront</a>
+        <a href="flavors.html">Flavored Teas</a>
+        <a href="interactive.html">Interactive Studio</a>
+        <a href="login.html" id="navLoginLink">Login</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-outline">Back to Shop</a>
+        <div class="more-menu" data-more-menu>
+          <button type="button" class="more-menu-btn" data-more-btn aria-haspopup="menu" aria-expanded="false" aria-label="More options menu" title="Menu &amp; Order Tracking">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="5" r="2"/>
+              <circle cx="12" cy="12" r="2"/>
+              <circle cx="12" cy="19" r="2"/>
+            </svg>
+          </button>
+          <div class="more-dropdown" data-more-dropdown role="menu">
+            <div class="more-dropdown-label">Orders</div>
+            <a href="orders.html#track" class="more-dropdown-item is-highlight" role="menuitem">
+              <strong>Track Order</strong>
+              <small>Live Wayanad delivery status</small>
+            </a>
+            <a href="orders.html#details" class="more-dropdown-item is-highlight" role="menuitem">
+              <strong>Order Details</strong>
+              <small>Items, address &amp; receipt</small>
+            </a>
+            <div class="more-divider"></div>
+            <div class="more-dropdown-label">Explore Store</div>
+            <a href="index.html#shop" class="more-dropdown-item" role="menuitem">Shop All</a>
+            <a href="flavors.html" class="more-dropdown-item" role="menuitem">Flavored Teas</a>
+            <a href="interactive.html" class="more-dropdown-item" role="menuitem">Interactive Studio</a>
+            <a href="address.html" class="more-dropdown-item" role="menuitem">Delivery Addresses</a>
+            <a href="login.html" class="more-dropdown-item" role="menuitem">Account / Login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="shop-top" style="margin-bottom:1.5rem;">
+        <div>
+          <span class="kicker">Delivery Book</span>
+          <h1 style="font-size:2rem; margin-bottom:0.2rem;">Add &amp; Manage Delivery Addresses</h1>
+          <p id="addrSubtitle" class="muted">Saved addresses auto-fill during checkout at J J SPICES.</p>
+        </div>
+        <a href="login.html" id="accountChip" class="btn btn-outline">Sign In / Account</a>
+      </div>
+
+      <div class="address-layout">
+        <section class="auth-card">
+          <h2 style="font-size:1.35rem; margin-bottom:0.25rem;">Add New Address</h2>
+          <p class="muted" style="font-size:0.86rem; margin-bottom:0.9rem;">Enter where we should deliver your tea powders, spices &amp; sweets.</p>
+          <div id="addrMsg" class="inline-msg" hidden></div>
+
+          <form id="addressForm" class="order-form">
+            <label>Full Name
+              <input id="adrName" type="text" required placeholder="Ananya Nair" />
+            </label>
+            <label>Mobile Number
+              <input id="adrPhone" type="tel" required placeholder="9876543210" />
+            </label>
+            <label>House / Flat / Building
+              <input id="adrHouse" type="text" required placeholder="Green Villa, Near Bus Stand" />
+            </label>
+            <label>Street / Area / Landmark
+              <input id="adrStreet" type="text" required placeholder="Meppadi Road, Kalpetta" />
+            </label>
+            <div class="two-col">
+              <label>Town / City
+                <input id="adrCity" type="text" required placeholder="Kalpetta" />
+              </label>
+              <label>PIN Code
+                <input id="adrPin" type="text" required pattern="[0-9]{6}" maxlength="6" placeholder="673121" />
+              </label>
+            </div>
+            <div class="two-col">
+              <label>District &amp; State
+                <input id="adrState" type="text" required value="Wayanad, Kerala" />
+              </label>
+              <label>Address Type
+                <select id="adrLabel">
+                  <option value="Home">Home</option>
+                  <option value="Work">Work</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+            </div>
+            <label class="check-row">
+              <input id="adrDefault" type="checkbox" checked />
+              <span>Use as default delivery address</span>
+            </label>
+            <button type="submit" class="btn btn-green">Save Delivery Address</button>
+          </form>
+        </section>
+
+        <section>
+          <h2 style="font-size:1.35rem; margin-bottom:0.9rem;">Saved Addresses</h2>
+          <div id="addressList" class="address-list"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>&copy; 2026 J J SPICES &mdash; Wayanad, Kerala</span>
+      <span>Contact: <a href="mailto:juvalsaju999@gmail.com" style="text-decoration: underline;">juvalsaju999@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

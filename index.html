@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J J SPICES — Wayanad Tea Powder Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="account.js"></script>
+  <script defer src="shop.js"></script>
+</head>
+
+<body>
+  <div class="top-banner">
+    Pure comfort &amp; Naturally spiced &bull; Free delivery on orders above <strong>&#8377;499</strong>
+  </div>
+
+  <header class="header">
+    <div class="container header-row">
+      <a href="#top" class="logo">
+        <span class="logo-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="54" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="jjSealGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f7fdf8" />
+                <stop offset="100%" stop-color="#dcf2e0" />
+              </linearGradient>
+              <linearGradient id="jjRingGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#69ca7b" />
+                <stop offset="100%" stop-color="#3f9a51" />
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="29.5" fill="url(#jjSealGrad)" stroke="url(#jjRingGrad)" stroke-width="2.6" />
+            <circle cx="32" cy="32" r="25" stroke="#c96f32" stroke-opacity="0.55" stroke-width="1.2"
+              stroke-dasharray="3 2.5" />
+            <path
+              d="M20 20C22.5 14.5 28.5 14 32 18.5C35.5 14 41.5 14.5 44 20C39 21.5 35 20.5 32 18.5C29 20.5 25 21.5 20 20Z"
+              fill="#4cae5f" />
+            <path d="M32 9.5L33.1 12.4L36 13.5L33.1 14.6L32 17.5L30.9 14.6L28 13.5L30.9 12.4L32 9.5Z" fill="#c96f32" />
+            <text x="32" y="36" text-anchor="middle" fill="#256e35" font-family="Georgia, serif" font-size="16"
+              font-weight="700" letter-spacing="1.2">JJ</text>
+            <rect x="11" y="39.5" width="42" height="12.5" rx="6.25" fill="#4cae5f" />
+            <text x="32" y="48.2" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif"
+              font-size="7.6" font-weight="700" letter-spacing="0.9">SPICES</text>
+          </svg>
+        </span>
+        <div>
+          <strong>J J SPICES</strong>
+          <small>Wayanad Tea, Spices &amp; Sweets</small>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Main Menu">
+        <a href="#shop">Shop All</a>
+        <a href="flavors.html">Flavored Teas</a>
+        <a href="interactive.html">Interactive Studio</a>
+        <a href="address.html">Addresses</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" id="headerLoginBtn" class="nav-pill">Login</a>
+        <button type="button" id="openCartBtn" class="cart-btn">
+          Cart <span id="cartBadge" class="cart-badge">0</span>
+        </button>
+        <div class="more-menu" data-more-menu>
+          <button type="button" class="more-menu-btn" data-more-btn aria-haspopup="menu" aria-expanded="false"
+            aria-label="More options menu" title="Menu &amp; Order Tracking">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="5" r="2" />
+              <circle cx="12" cy="12" r="2" />
+              <circle cx="12" cy="19" r="2" />
+            </svg>
+          </button>
+          <div class="more-dropdown" data-more-dropdown role="menu">
+            <div class="more-dropdown-label">Orders</div>
+            <a href="orders.html#track" class="more-dropdown-item is-highlight" role="menuitem">
+              <strong>Track Order</strong>
+              <small>Live Wayanad delivery status</small>
+            </a>
+            <a href="orders.html#details" class="more-dropdown-item is-highlight" role="menuitem">
+              <strong>Order Details</strong>
+              <small>Items, address &amp; receipt</small>
+            </a>
+            <div class="more-divider"></div>
+            <div class="more-dropdown-label">Explore Store</div>
+            <a href="#shop" class="more-dropdown-item" role="menuitem">Shop All</a>
+            <a href="flavors.html" class="more-dropdown-item" role="menuitem">Flavored Teas</a>
+            <a href="interactive.html" class="more-dropdown-item" role="menuitem">Interactive Studio</a>
+            <a href="address.html" class="more-dropdown-item" role="menuitem">Delivery Addresses</a>
+            <a href="login.html" class="more-dropdown-item" role="menuitem">Account / Login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">J J SPICES &bull; Pure Kerala Highland Harvest</span>
+          <h1>Wayanad tea powders, estate spices &amp; homemade chocolates.</h1>
+          <p class="hero-text">
+            Picked from family-run gardens around Meppadi, Vythiri, and Periya Peak. Shop fresh CTC tea powder, green
+            cardamom, Malabar spices, and artisanal homemade chocolates.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-green">Shop Tea, Spices &amp; Sweets</a>
+            <a href="flavors.html" class="btn btn-outline">Flavored Tea Powders</a>
+          </div>
+        </div>
+        <div class="hero-collage" aria-label="Featured Tea Powder, Spices, and Homemade Chocolates">
+          <figure class="hero-tile hero-tile-main">
+            <img src="assets/hero-tea.jpg" alt="Fresh Wayanad tea powders and whole spices" />
+            <figcaption>Tea Powders</figcaption>
+          </figure>
+          <figure class="hero-tile">
+            <img src="assets/wayanad-spices.jpg" alt="Wayanad green and black cardamom spices" />
+            <figcaption>Wayanad Spices</figcaption>
+          </figure>
+          <figure class="hero-tile">
+            <img src="assets/homemade-chocolates.jpg" alt="Artisanal homemade dark and milk chocolates" />
+            <figcaption>Homemade Chocolates</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section">
+      <div class="container">
+        <div class="shop-top">
+          <div>
+            <h2>Wayanad Tea Powders, Coffee, Spices &amp; Sweets</h2>
+            <p class="muted">Real estate harvests, roasted coffee &amp; homemade treats—pick your pack weight and add to cart.</p>
+          </div>
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter tea powders, coffee, spices, and sweets">
+            <button type="button" class="pill is-active" data-cat="all">All</button>
+            <button type="button" class="pill" data-cat="ctc">Tea Powders</button>
+            <button type="button" class="pill" data-cat="spiced">Flavored &amp; Masala Tea</button>
+            <button type="button" class="pill" data-cat="coffee">Coffee Powders</button>
+            <button type="button" class="pill" data-cat="spices">Wayanad Spices</button>
+            <button type="button" class="pill" data-cat="sweets">Sweets &amp; Chocolates</button>
+          </div>
+        </div>
+
+        <div id="productGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="estates" class="section section-tint">
+      <div class="container">
+        <h2 class="center-title">Fresh from Wayanad Gardens</h2>
+        <div class="gallery-strip">
+          <figure class="gallery-card">
+            <img src="assets/wayanad-estate.jpg" alt="Wayanad hillside tea plantation in Kerala" />
+            <figcaption>Periya &amp; Wayanad Tea Hills</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/periya-peak.jpg" alt="Freshly plucked green tea leaves showing leaf grades" />
+            <figcaption>Fresh Estate Leaf Picking</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/meppadi-ctc.jpg" alt="Close-up of crushed Wayanad CTC tea powder" />
+            <figcaption>Strong Crushed CTC Tea Powder</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/wayanad-spices.jpg" alt="Green and black cardamom pods from Wayanad" />
+            <figcaption>Wayanad Green &amp; Black Cardamom</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/cinnamon-spice.jpg" alt="Ground cinnamon spice powder and whole quills" />
+            <figcaption>Stone-Ground Cinnamon &amp; Quills</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/wayanad-hills.jpg" alt="Misty morning view across Wayanad tea estates" />
+            <figcaption>Misty Morning Estates, Wayanad</figcaption>
+          </figure>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Misty High-Altitude Leaf</h3>
+            <p>Grown between 900m and 1,400m near Chembra and Vythiri, giving every cup natural sweetness and brisk
+              aroma.</p>
+          </article>
+          <article class="info-card">
+            <h3>Real Wayanad Spices</h3>
+            <p>Our masala blends use locally harvested Wayanad green cardamom, dried ginger, and Malabar black
+              pepper—never artificial flavoring.</p>
+          </article>
+          <article class="info-card">
+            <h3>Fresh Weekly Packing</h3>
+            <p>Crushed and packed in moisture-locked pouches so the first spoonful tastes as bold as estate-fresh tea.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="brew" class="section">
+      <div class="container brew-box">
+        <div>
+          <span class="kicker">Classic Wayanad Chaya</span>
+          <h2>How to brew a strong cup in 3 minutes</h2>
+          <ol class="brew-steps">
+            <li>Bring 100ml water to a rolling boil with 1.5 tsp (<strong>4g</strong>) of Meppadi CTC or Cardamom Tea
+              Powder.</li>
+            <li>Simmer for 60 seconds until deep copper-red color develops.</li>
+            <li>Pour in 100ml milk and sugar or jaggery to taste; let it rise once, then strain hot.</li>
+          </ol>
+        </div>
+        <div class="brew-note">
+          <strong>Quick Tip</strong>
+          <p>For black tea (sulaimani), use half a teaspoon of Chembra Mist Gold powder with a squeeze of fresh lemon
+            and crushed ginger.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>&copy; 2026 J J SPICES &mdash; Wayanad, Kerala</span>
+      <span>Contact: <a href="mailto:juvalsaju999@gmail.com"
+          style="text-decoration: underline;">juvalsaju999@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="backdrop" class="backdrop"></div>
+  <aside id="cartDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading">
+    <div class="drawer-head">
+      <h2 id="cartHeading">Your Tea Cart</h2>
+      <button type="button" id="closeCartBtn" class="close-btn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div id="shippingNote" class="shipping-note"></div>
+    <div id="cartItems" class="drawer-body"></div>
+
+    <div class="drawer-foot">
+      <div class="totals">
+        <div><span>Subtotal</span><strong id="subtotalVal">&#8377;0</strong></div>
+        <div><span>Delivery</span><strong id="shippingVal">&#8377;40</strong></div>
+        <div class="grand-total"><span>Total</span><strong id="totalVal">&#8377;0</strong></div>
+      </div>
+      <button type="button" id="checkoutBtn" class="btn btn-amber full-btn">Place Order</button>
+    </div>
+  </aside>
+
+  <!-- Simple Checkout Modal -->
+  <div id="orderModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="orderHeading">
+    <div class="modal-box">
+      <button type="button" id="closeOrderBtn" class="close-btn modal-x" aria-label="Close order form">&times;</button>
+      <div id="orderBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
